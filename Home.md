@@ -10,5 +10,6 @@ Sidekiq.configure_server do |config|
     chain.insert_before Sidekiq::Batch::Server, Apartment::Sidekiq::Middleware::Server
   end
 end
+```
 
 You can see the current state of your middleware chains when you start Sidekiq with `-v`.
