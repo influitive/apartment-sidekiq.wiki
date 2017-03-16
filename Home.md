@@ -1,6 +1,6 @@
-## Notes
+## FAQ
 
-### Sidekiq Pro batch callbacks run without a tenant
+### Why do Sidekiq Pro batch callbacks run without a tenant?
 
 Make sure Apartment's server-side middleware comes before the Batch middleware.  Put this in your initializer to rejigger it's location.
 
