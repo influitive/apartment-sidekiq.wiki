@@ -13,3 +13,8 @@ end
 ```
 
 You can see the current state of your middleware chains when you start Sidekiq with `-v`.
+
+```
+2017-03-17T00:01:25.728Z 8082 TID-owji388x0 DEBUG: Client Middleware: Sidekiq::Batch::Client, Apartment::Sidekiq::Middleware::Client, Sidekiq::Enterprise::Unique::Client, Sidekiq::Enterprise::Crypto::Client
+2017-03-17T00:01:25.728Z 8082 TID-owji388x0 DEBUG: Server Middleware: Sidekiq::Middleware::Server::RetryJobs, Sidekiq::Middleware::Server::Logging, Sidekiq::Limiter::Middleware, Sidekiq::Enterprise::Unique::Server, Sidekiq::Batch::Server, Apartment::Sidekiq::Middleware::Server, Sidekiq::Enterprise::Crypto::Server
+```
